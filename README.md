@@ -30,7 +30,7 @@
 | 原始目录 | `Java/35FileCopyRunner` |
 | 早期聚合仓库 | [`Java-Demo`](https://github.com/YuZhangWang/Java-Demo) |
 | 独立仓库 | [`JavaFileCopyRunner`](https://github.com/YuZhangWang/JavaFileCopyRunner) |
-| 配套博客 | [File Copy Runner](https://yuzhang.wang/project-java-file-copy-runner/) |
+| 配套博客 | [File Copy Runner](https://yuzhang.wang/268-java-file-copy-runner/) |
 
 ## 目录结构
 
@@ -134,7 +134,7 @@ public class RunCopy
 
 ## 相关文章
 
-- 博客文章：[File Copy Runner](https://yuzhang.wang/project-java-file-copy-runner/)
+- 博客文章：[File Copy Runner](https://yuzhang.wang/268-java-file-copy-runner/)
 - GitHub 仓库：[JavaFileCopyRunner](https://github.com/YuZhangWang/JavaFileCopyRunner)
 - 项目总览：[YuZhangWang 的项目档案](https://yuzhang.wang/project/)
 
